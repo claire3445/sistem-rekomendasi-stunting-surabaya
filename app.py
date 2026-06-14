@@ -219,7 +219,7 @@ with tab1:
         (c1, "Jumlah Puskesmas", f"{len(df)}"),
         (c2, "Jumlah Cluster (k)", f"{kmeans.n_clusters}"),
         (c3, "Silhouette Score", f"{SIL:.3f}"),
-        (c4, "Unit Analisis", "Puskesmas, Kota Surabaya"),
+        (c4, "Unit Analisis", "Kota Surabaya"),
     ]
     for col, label, value in cards:
         col.markdown(
