@@ -1,0 +1,59 @@
+{
+  "silhouette_score": 0.24670339171209724,
+  "profiles": {
+    "0": {
+      "cluster_id": 0,
+      "priority_rank": 1,
+      "n_wilayah": 5,
+      "mean_features": {
+        "prevalensi_stunting_pct": 1.8579999999999999,
+        "rasio_beban_posyandu": 76.46224,
+        "pct_sanitasi_aman": 14.431999999999999,
+        "pct_pengelolaan_sampah_rt": 85.834
+      },
+      "nama_paket": "Intervensi Intensif - Pemulihan Motorik Dasar",
+      "warna_paket": "intensif",
+      "deskripsi_paket": "Wilayah dengan prevalensi balita pendek (stunting) tertinggi. Defisit gizi kronis pada tahap ini umumnya sudah berdampak pada perkembangan motorik kasar/halus. Fokus intervensi: stimulasi motorik dasar terstruktur (tummy time, latihan duduk-merangkak-berjalan sesuai usia), pemberian makanan tambahan tinggi protein, pemantauan tumbuh kembang intensif (bulanan), serta rujukan ke puskesmas/fasilitas lanjutan untuk kasus stunting berat."
+    },
+    "1": {
+      "cluster_id": 1,
+      "priority_rank": 2,
+      "n_wilayah": 22,
+      "mean_features": {
+        "prevalensi_stunting_pct": 0.5554545454545455,
+        "rasio_beban_posyandu": 106.14768636363637,
+        "pct_sanitasi_aman": 11.772272727272728,
+        "pct_pengelolaan_sampah_rt": 89.13818181818182
+      },
+      "nama_paket": "Intervensi Menengah - Stimulasi Sensorik & Bahasa",
+      "warna_paket": "menengah",
+      "deskripsi_paket": "Wilayah dengan beban layanan posyandu per balita yang tinggi (rasio balita per posyandu aktif tinggi) dan akses sanitasi aman yang masih rendah, meski prevalensi stunting belum setinggi cluster prioritas pertama. Fokus intervensi: penguatan kapasitas kader posyandu (penambahan SDM/jadwal layanan agar tidak overload), modul stimulasi sensorik dan bahasa pada balita (permainan tekstur/suara, story-telling rutin), serta akselerasi program STBM untuk perbaikan akses sanitasi aman."
+    },
+    "2": {
+      "cluster_id": 2,
+      "priority_rank": 3,
+      "n_wilayah": 36,
+      "mean_features": {
+        "prevalensi_stunting_pct": 0.48416666666666663,
+        "rasio_beban_posyandu": 59.09128888888889,
+        "pct_sanitasi_aman": 16.46055555555556,
+        "pct_pengelolaan_sampah_rt": 88.19416666666667
+      },
+      "nama_paket": "Intervensi Preventif - Penguatan Kognitif Dini",
+      "warna_paket": "preventif",
+      "deskripsi_paket": "Wilayah dengan profil paling stabil: prevalensi stunting relatif rendah, beban posyandu terkendali, dan akses sanitasi aman relatif lebih baik dibanding cluster lain. Fokus intervensi: penguatan kognitif dini melalui kegiatan stimulasi dini terjadwal (bermain edukatif, membaca bersama), edukasi gizi rutin untuk ibu/pengasuh, serta menjaga peran posyandu sebagai sistem deteksi dini agar kondisi wilayah tidak memburuk."
+    }
+  },
+  "features": [
+    "prevalensi_stunting_pct",
+    "rasio_beban_posyandu",
+    "pct_sanitasi_aman",
+    "pct_pengelolaan_sampah_rt"
+  ],
+  "feature_notes": {
+    "pct_sanitasi_aman": "Persentase KK dengan akses sanitasi AMAN (jamban sehat dengan pengelolaan limbah aman) - tier 'safely managed sanitation' (SDG 6.2), Tabel 81 Profil Kesehatan Kota Surabaya 2024. BUKAN persentase akses sanitasi layak dasar (yang di Surabaya sudah mendekati 100%)."
+  },
+  "small_cluster_warning": {
+    "0": 5
+  }
+}
